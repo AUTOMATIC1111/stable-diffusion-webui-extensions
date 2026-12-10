@@ -1,7 +1,7 @@
 {
     "name": "Restore",
     "url": "https://github.com/flynbird-cyber/Restore.git",
-    "description": "Restore up to 2,000 saved PNG images and their generation metadata directly to the txt2img gallery after unexpected restarts or accidental new generations. Resume image selection, Hires. fix, and further processing without rebuilding the workflow.",
+    "description": "Restore — txt2img Gallery Recovery for Stable Diffusion web UI (AUTOMATIC1111). Recover up to 5,000 saved PNGs with their generation metadata in one click.",
     "tags": [
         "script",
         "dropdown",
