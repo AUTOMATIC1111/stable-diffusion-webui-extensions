@@ -1,0 +1,6 @@
+{
+    "name": "Guyanonymous' Drop and Create",
+    "url": "https://github.com/Guyanonymous-x/guyanonymous_drop_and_create_sdwebui_extension.git",
+    "description": "A tab for building prompts from Guyanonymous' Wildcards 2027 lists: pick parts from menus or roll the rest, then send to txt2img, img2img or Prompts from file or textbox. Downloads the lists once on first start.",
+    "tags": ["tab", "prompting"]
+}
