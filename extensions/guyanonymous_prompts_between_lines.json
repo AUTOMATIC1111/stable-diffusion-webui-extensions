@@ -1,0 +1,6 @@
+{
+    "name": "Guyanonymous' Prompts Between Lines",
+    "url": "https://github.com/Guyanonymous-x/guyanonymous_prompts_between_lines_sdwebui_extension.git",
+    "description": "Adds 'between lines' to the Prompts from file or textbox script: each list line goes between the start lines and the last line of your prompt, so every prompt can share a fixed opening and ending.",
+    "tags": ["script", "prompting"]
+}
