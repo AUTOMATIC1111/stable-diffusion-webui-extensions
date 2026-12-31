@@ -1,0 +1,10 @@
+
+{
+  "name": "Inpaint Toolbox",
+  "url": "https://github.com/GNIR33NIGN3/inpaint-toolbox.git",
+  "description": "Additional painting, erasing, cropping, brush and mask tools for the AUTOMATIC1111 Inpaint tab. Built for Gradio 3.41.2.",
+  "tags": [
+    "script"
+  ]
+}
+
